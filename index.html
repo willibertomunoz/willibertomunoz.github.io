@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://willibertomunoz.github.io/">
+  <title>Guillermo Muñoz · Software Engineer</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<nav>
+  <div>
+    <a href="#inicio" data-en="Home">Inicio</a>
+    <a href="#perfil" data-en="About">Sobre mí</a>
+    <a href="#formacion" data-en="Education">Formación</a>
+    <a href="#experiencia" data-en="Experience">Experiencia</a>
+    <a href="#proyectos" data-en="Projects">Proyectos</a>
+    <a href="#habilidades" data-en="Skills">Habilidades</a>
+    <a href="#contacto" data-en="Contact">Contacto</a>
+  </div>
+  <aside><button id="language" aria-label="English"><b>ES</b> / <b>EN</b></button>
+      <button id="theme" aria-label="Cambiar tema">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </aside>
+</nav>
+<header id="inicio">
+  <h1 data-en="I’m Guillermo Muñoz.">Soy Guillermo Muñoz.</h1>
+  <p data-en="I’m a software engineer based in Mexico City. I build distributed systems with Scala and Spark and develop backend services in Java and C#.">Soy ingeniero de software en Ciudad de México. Diseño sistemas distribuidos con Scala y Spark y desarrollo servicios backend en Java y C#.</p>
+  <div class="social">
+    <a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/gmunozma/" target="_blank" rel="noopener noreferrer">in</a>
+    <a href="https://github.com/willibertomunoz" aria-label="GitHub" title="GitHub">&lt;/&gt;</a>
+    <a href="#contacto" aria-label="Contacto / Contact"><svg viewBox="0 0 24 24"><path d="M2 4h20v16H2z M2 5l10 8L22 5"/></svg></a>
+  </div>
+  <a class="down" href="#perfil" aria-label="Sobre mí / About"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></a>
+</header>
+<main>
+  <section id="perfil">
+    <div class="avatar">GM</div>
+    <article><h2 data-en="About me">Sobre mí</h2>
+    <p data-en="I work on high-volume data pipelines. At Workstate I led a team of engineers and mentored developers and QA specialists.">Trabajo en la optimización de procesos que manejan grandes volúmenes de datos. En Workstate dirigí un equipo de ingeniería y acompañé a profesionales de desarrollo y control de calidad.</p></article>
+  </section>
+  <section id="formacion">
+    <h2 data-en="Education">Formación</h2>
+    <div>
+      <h3>Tecnológico de Estudios Superiores de Cuautitlán Izcalli</h3>
+      <p data-en="Master’s degree in Information Technology">Maestría en Tecnologías de la Información</p>
+      <h3>Universidad Nacional Autónoma de México</h3>
+      <p data-en="Bachelor’s degree in Information Technology">Licenciatura en Tecnología de la Información</p>
+    </div>
+  </section>
+  <section id="experiencia">
+    <h2 data-en="Experience">Experiencia</h2>
+    <div>
+      <h3>Intelliswift · LTTS</h3>
+      <p data-en="Software Developer · Since March 2026">Software Developer · Desde marzo de 2026</p>
+      <h3>Workstate</h3>
+      <p data-en="Software Engineering Consultant · 2022–2025">Consultor de ingeniería de software · 2022–2025</p>
+    </div>
+  </section>
+  <section id="proyectos">
+    <h2 data-en="Projects">Proyectos</h2>
+    <div>
+      <h3>SciFinder</h3>
+      <p data-en="I integrated AI search so researchers could ask questions in natural language and explore the sources behind each summary.">Integré búsquedas con IA para que los investigadores pudieran consultar datos en lenguaje natural y explorar las fuentes de cada resumen.</p>
+      <h3>Paysafe</h3>
+      <p data-en="I built payment processing services with C# and SQL Server and deployed them to Azure.">Desarrollé servicios de procesamiento de pagos con C# y SQL Server y los desplegué en Azure.</p>
+    </div>
+  </section>
+  <section id="habilidades">
+    <h2 data-en="Skills">Habilidades</h2>
+    <div>
+      <h3 data-en="Data engineering">Ingeniería de datos</h3>
+      <p>Scala · Spark · PySpark · Amazon EMR · Solr</p>
+      <h3 data-en="Backend and infrastructure">Backend e infraestructura</h3>
+      <p>Java · C# · .NET · SQL Server · Docker · AWS · Azure</p>
+    </div>
+  </section>
+</main>
+<footer id="contacto">
+  <h2 data-en="Let’s talk">Hablemos</h2>
+  <a href="https://www.linkedin.com/in/gmunozma/" data-en="Connect on LinkedIn ↗">Conectar en LinkedIn ↗</a>
+  <button id="copy">
+      <svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5q0-2-3-2H6Q3 3 3 6v6q0 3 2 3"/></svg>
+      <span aria-live="polite" data-en="Copy profile link">Copiar enlace del perfil</span>
+    </button>
+  <div>© 2026 Guillermo Muñoz</div>
+</footer>
+</body>
+</html>
