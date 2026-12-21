@@ -33,12 +33,12 @@ footer {flex-direction:column;padding:70px 0;gap:16px;background:#15161a}
 footer a {color:var(--accent)}
 footer div,#copy {font-size:14px;gap:10px}
 footer div {margin-top:30px;color:#aaa}
-@media(max-width:1100px){
+@media(max-width:1200px){
  nav {flex-direction:column;padding:8px;gap:4px}
  aside {position:static}
  html {scroll-padding-top:100px}
 }
-@media(max-width:760px){
+@media(max-width:860px){
  nav div {flex-wrap:wrap;gap:2px 14px;max-width:450px}
  nav a {font-size:10px;letter-spacing:1px}
  section {grid-template-columns:1fr;gap:28px;padding-block:45px}
@@ -57,3 +57,4 @@ footer div {margin-top:30px;color:#aaa}
   .school>a {width:128px}
   .school img {height:72px}
 }
+#cursos a {text-decoration:underline;text-underline-offset:4px}
